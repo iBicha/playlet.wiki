@@ -1,20 +1,20 @@
 # Playlet stats
 
-This page was automatically generated on 6/1/2025, 7:06:11 AM (Eastern Time).
+This page was automatically generated on 6/2/2025, 7:06:58 AM (Eastern Time).
 
-## Channel Health
+## App Health
 
-![Channel Health](Channel_Health_2025-06-01T0004.png)
+![App Health](App_Health_2025-06-02T0002.png)
 
-## Channel Engagement
+## App Engagement
 
-![Channel Engagement](Channel_Engagement_2025-06-01T0001.png)
+![App Engagement](App_Engagement_2025-06-02T0002.png)
 
 ## Viewership Summary
 
-![Viewership Summary](Viewership_Summary_2025-06-01T0001.png)
+![Viewership Summary](Viewership_Summary_2025-06-02T0002.png)
 
-## Channel Stability
+## App Stability
 
-![Channel Stability](Channel_Stability_2025-06-01T0004.png)
+![App Stability](App_Stability_2025-06-02T0002.png)
 
